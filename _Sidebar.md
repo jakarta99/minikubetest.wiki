@@ -1,3 +1,3 @@
-* [Kubernetes 基本介紹] ()
+* [Kubernetes 基本介紹](Home)
 * Minikube
   + [基本指令](Minikube-指令)
